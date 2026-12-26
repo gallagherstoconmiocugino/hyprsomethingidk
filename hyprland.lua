@@ -101,6 +101,11 @@ hl.device({
     sensitivity = -0.9,
 })
 
+hl.device({
+    name        = "elan050b:00-04f3:31c3-touchpad",
+    sensitivity = 0.3,
+})
+
 --[[hl.gesture({
   fingers = 3,
   direction = "horizontal",
@@ -118,6 +123,7 @@ hl.bind(mainMod .. " + E", hl.dsp.exec_cmd("nemo"))
 hl.bind(mainMod .. " + V", hl.dsp.window.float({ action = "toggle" }))
 hl.bind(mainMod .. " + Space", hl.dsp.exec_cmd("rofi -show run -no-config -theme 'theme' -theme-str 'window { border: 1px; }'"))
 hl.bind(mainMod .. " + F", hl.dsp.exec_cmd("zen-browser"))
+hl.bind("Ctrl + ALT + Space", hl.dsp.exec_cmd("handy --toggle-transcription"))
 hl.bind(mainMod .. " + mouse_down", hl.dsp.focus({ workspace = "e+1" }))
 hl.bind(mainMod .. " + mouse_up",   hl.dsp.focus({ workspace = "e-1" }))
 hl.bind(mainMod .. " + left",  hl.dsp.focus({ direction = "left" }))
@@ -163,7 +169,7 @@ hl.window_rule({name="kitty",match={class="kitty"},opacity="0.8"})
 hl.window_rule({name="dolphin",match={class="dolphin"},opacity="0.8"})
 hl.window_rule({name="polkit-mate-authentication-agent",match={class="polkit-mate-authentication-agent"},opacity="0.8"})
 hl.window_rule({name="nemo",match={class="nemo"},opacity="0.8"})
-hl.window_rule({name="vesktop",match={class="vesktop"},opacity="0.8"})
+hl.window_rule({name="com.discord.libdiscord",match={class="com.discord.libdiscord"},opacity="0.8"})
 hl.window_rule({name="qt6ct",match={class="qt6ct"},opacity="0.8"})
 hl.window_rule({name="nwg-look",match={class="nwg-look"},opacity="0.8"})
 hl.window_rule({name="hyprland-share-picker",match={class="hyprland-share-picker"},opacity="0.8"})
